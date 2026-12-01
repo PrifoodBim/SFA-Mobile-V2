@@ -23,7 +23,7 @@ Project: `@bimsauco-project/sfa-mobile` on expo.dev. Android only for now.
 |---|---|---|
 | `npm run build:dev` | development | APK with the dev client (loads code from Metro) |
 | `npm run build:preview` | preview | Installable APK for testers |
-| `npm run build:production` | production | AAB for Google Play, build number auto-increments |
+| `npm run build:production` | production | Installable APK for field reps, build number auto-increments |
 
 The Android keystore is generated and kept on EAS on the first build; back it up with `eas credentials`.
 

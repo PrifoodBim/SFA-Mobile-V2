@@ -2,7 +2,7 @@ import styled, { css } from "styled-components/native"
 import { VERSION } from "@/constants/strings"
 
 type Props = {
-  /** Pinned to the bottom over the content (login) instead of filling the remaining space. */
+  /** Pinned to the bottom over the content (login) instead of sitting below it. */
   isFloating?: boolean
   buildColor: string
   /** Extra line height on the copyright text. */
@@ -19,10 +19,7 @@ const Wrapper = styled.View<{ $isFloating: boolean }>`
           bottom: 4px;
           width: 100%;
         `
-      : css`
-          flex: 1;
-          bottom: 0;
-        `}
+      : ""}
 `
 
 const Copyright = styled.Text<{ $isSpaced: boolean }>`
@@ -44,7 +41,7 @@ export default function AuthFooter(props: Readonly<Props>) {
 
   return (
     <Wrapper $isFloating={isFloating}>
-      <Copyright $isSpaced={isSpaced}>CopyRight @ 2025</Copyright>
+      <Copyright $isSpaced={isSpaced}>Copyright @ 2025</Copyright>
       <Build $color={buildColor}>Build {VERSION}</Build>
     </Wrapper>
   )

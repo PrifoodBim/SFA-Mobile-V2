@@ -197,6 +197,7 @@ export default function CustomerInventory() {
         description={item.packingType || ""}
         item={item}
         placeHolder="Quantity"
+        placeholderTextColor="#6C757D"
         calendarTitle="Expiry Date"
         onChangeText={updateItem}
         onDateChange={onDateChange}

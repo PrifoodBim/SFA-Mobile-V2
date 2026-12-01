@@ -15,6 +15,7 @@ type Props = {
   isShowCheckBox?: boolean
   isAllowOpenCalendar?: boolean
   placeHolder?: string
+  placeholderTextColor?: string
   item: ItemProduct
   calendarTitle?: string
   onChangeText?: (id: string, amount: string) => void
@@ -136,6 +137,7 @@ export default function ProductItem(props: Readonly<Props>) {
     isShowCheckBox = false,
     item,
     placeHolder,
+    placeholderTextColor,
     onChangeText,
     onCheckItem,
     calendarTitle,
@@ -192,6 +194,7 @@ export default function ProductItem(props: Readonly<Props>) {
               <AmountInput
                 $hasValue={!!amount}
                 placeholder={placeHolder ?? ""}
+                placeholderTextColor={placeholderTextColor}
                 value={amount}
                 keyboardType="number-pad"
                 onChangeText={changeAmount}

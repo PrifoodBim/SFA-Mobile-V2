@@ -78,6 +78,7 @@ export default function CustomerOsa() {
         description={item.packingType || ""}
         item={item}
         placeHolder="High Price"
+        placeholderTextColor="#6C757D"
         isShowCheckBox={true}
         onChangeText={updateItem}
         onCheckItem={checkItem}

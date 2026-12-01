@@ -16,7 +16,7 @@ export async function exitCustomerVisit(): Promise<boolean> {
 
   if (isTransactionIncomplete(transactionData)) {
     await alert({
-      title: "Incomplete Transaction",
+      title: "Required Transaction",
       message:
         "You have a saved OSA transaction. Please complete and save the DSR before exiting this customer.",
     })
@@ -55,7 +55,7 @@ export async function blockIfOtherVisitIncomplete(
   }
 
   await alert({
-    title: "Incomplete Transaction",
+    title: "Required Transaction",
     message: `Please complete the transaction of customer ${transactionData.customerCode} before proceeding to another customer.`,
   })
   return true

@@ -111,7 +111,13 @@ export default function ForgotPassword() {
   return (
     <Background source={FORGOT_PASSWORD_BG}>
       <KeyboardAvoidingView behavior="padding" style={{ flex: 1 }}>
-        <ScrollView {...keyboardScroll}>
+        {/* The form fits the screen; scrolling is only needed to keep the
+            focused field above the keyboard. */}
+        <ScrollView
+          {...keyboardScroll}
+          scrollEnabled={isKeyboardVisible}
+          showsVerticalScrollIndicator={false}
+        >
           <LogoWrapper>
             <Logo source={LOGO} resizeMode="contain" />
           </LogoWrapper>

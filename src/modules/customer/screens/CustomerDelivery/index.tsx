@@ -70,6 +70,7 @@ export default function CustomerDelivery() {
         item={item}
         onChangeText={updateItem}
         placeHolder="Quantity"
+        placeholderTextColor="#6C757D"
       />
     )
   }
