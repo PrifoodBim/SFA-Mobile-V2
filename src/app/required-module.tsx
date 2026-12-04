@@ -56,7 +56,12 @@ export default function RequiredModuleModal() {
         <Title>Required Module</Title>
         <Message>
           You must complete{"\n"}
-          <Bold>{options.requirementNames} Records</Bold>
+          <Bold>
+            {/* "Inventory Count" already names the record; don't add "Records". */}
+            {options.requirementNames.endsWith("Count")
+              ? options.requirementNames
+              : `${options.requirementNames} Records`}
+          </Bold>
           {"\n"}transaction before accessing this module.
         </Message>
         <Actions>

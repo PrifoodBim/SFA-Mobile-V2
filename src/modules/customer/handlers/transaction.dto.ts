@@ -56,7 +56,7 @@ export const TRANSACTION_REQUIREMENTS: Record<
 export const TRANSACTION_NAME: Record<TransactionType, string> = {
   [TransactionType.OSA]: "OSA",
   [TransactionType.PLANOGRAM]: "Planogram",
-  [TransactionType.INVENTORY]: "Inventory",
+  [TransactionType.INVENTORY]: "Inventory Count",
   [TransactionType.ORDER]: "Suggested Order",
   [TransactionType.DAR]: "DSR",
 }
