@@ -600,15 +600,15 @@ export async function handleUploadMarketAnalysis(setError: SetError) {
     if (failed > 0) {
       setError(
         failedUploadMessage(
-          "Uploading of market analysis not sync",
+          "Uploading of market scan not sync",
           failed,
           data.length,
         ),
       )
     }
   } catch (error) {
-    log.error("Uploading of market analysis not sync", error)
-    setError("Uploading of market analysis not sync")
+    log.error("Uploading of market scan not sync", error)
+    setError("Uploading of market scan not sync")
   }
 }
 

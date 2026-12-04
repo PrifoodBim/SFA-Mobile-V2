@@ -43,7 +43,7 @@ export const customerDashboardOption: CustomerOptionType[] = [
   {
     optionId: "02.4",
     title: "Delivery",
-    header: "Weekly Delivery",
+    header: "Count Delivery",
     description: "Product receiving",
     route: Route.CUSTOMER_DELIVERY,
     permissionId: PermissionAccess.Mobile_Customer_Delivery,
@@ -52,7 +52,7 @@ export const customerDashboardOption: CustomerOptionType[] = [
   {
     optionId: "02.5",
     title: "Inventory",
-    header: "Weekly Inventory",
+    header: "Count Inventory",
     description: "Product counting",
     route: Route.CUSTOMER_INVENTORY,
     permissionId: PermissionAccess.Mobile_Customer_Inventory,
@@ -61,7 +61,7 @@ export const customerDashboardOption: CustomerOptionType[] = [
   {
     optionId: "02.6",
     title: "Market",
-    header: "Market Analysis",
+    header: "Market Scan",
     description: "Competitor check",
     route: Route.CUSTOMER_MARKET,
     permissionId: PermissionAccess.Mobile_Customer_MarketAnalysis,

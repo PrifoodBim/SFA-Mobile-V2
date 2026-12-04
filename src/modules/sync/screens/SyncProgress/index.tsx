@@ -104,7 +104,7 @@ const SYNC_STEPS: SyncStep[] = [
     run: ({ setError }) => syncCsRecordToServer(setError),
   },
   {
-    name: "Market analysis upload",
+    name: "Market scan upload",
     run: ({ setError }) => handleUploadMarketAnalysis(setError),
   },
   {
